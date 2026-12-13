@@ -1,0 +1,12 @@
+# Compiled Java files
+*.class
+out/
+bin/
+
+# IntelliJ personal settings
+.idea/workspace.xml
+.idea/shelf/
+
+# OS files
+.DS_Store
+Thumbs.db
